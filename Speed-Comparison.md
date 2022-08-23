@@ -26,6 +26,8 @@ For Vaporetto and KyTea, we used the compact SVM model based on BCCWJ and UniDic
 
 We tokenize all sentences in *[I Am a Cat (by Soseki Natsume)](https://www.aozora.gr.jp/cards/000148/card789.html)*, which is available at Aozora Bunko, and report the elapsed time averaged on 100 runs.
 
+The benchmark code can be found [here](https://github.com/legalforce-research/tokenizer-speed-bench).
+
 ## Machine
 
 The following is the specification of the used machine:
