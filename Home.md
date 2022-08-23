@@ -1,1 +1,1 @@
-Welcome to the vibrato wiki!
+- [Speed-Comparison](https://github.com/daac-tools/vibrato/wiki/Speed-Comparison)
