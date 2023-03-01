@@ -14,7 +14,7 @@ For Vibrato and MeCab, we evaluate two system dictionaries: [IPADIC 2.7.0](https
 For Lindera, we evaluate two versions: [IPADIC](https://github.com/lindera-morphology/lindera/tree/main/lindera-ipadic) and [UniDic](https://github.com/lindera-morphology/lindera/tree/main/lindera-unidic).
 sudachi.rs is evaluated for [SudachiDict-core](https://github.com/WorksApplications/SudachiDict).
 
-Further, we evaluate two compact versions of Vibrato models for UniDic (distributed in [our release page](https://github.com/daac-tools/vibrato/releases/tag/v0.5.0)):
+Further, we evaluate two compact versions of Vibrato UniDic models (distributed in [our release page](https://github.com/daac-tools/vibrato/releases/tag/v0.5.0)):
 
 - raw-connector: `unidic-cwj-3_1_1+compact`
 - dual-connector `unidic-cwj-3_1_1+compact-dual`
@@ -61,3 +61,12 @@ The following is the specification of the used machine:
 | KyTea 2020-04-03 (jp-0.4.7-5) | 169 | 2.83 |
 | Vaporetto 0.6.1 (jp-0.4.7-5) | 21 | 0.51 |
 | rust-tinysegmenter 0.1.1 | 166 | 1.69 |
+
+Note that Vibrato UniDic models differ in size as follows.
+Thus, you can use the model with the time-space tradeoff of your choice.
+
+| Library (dict) | Model size [MB] |
+|---|---:|
+| Vibrato 0.5.0 (unidic-cwj 3.1.1) | 717 |
+| Vibrato 0.5.0 (unidic-cwj 3.1.1, raw-connector) | 252 |
+| Vibrato 0.5.0 (unidic-cwj 3.1.1, dual-connector) | 300 |
