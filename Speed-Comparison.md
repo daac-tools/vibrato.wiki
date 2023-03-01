@@ -34,7 +34,7 @@ We tokenize all sentences in *[I Am a Cat (by Soseki Natsume)](https://www.aozor
  - Number of sentences: 2,346
  - Number of characters per sentence: 158.8
 
-The benchmark code can be found [here](https://github.com/legalforce-research/tokenizer-speed-bench).
+The benchmark code can be found [here](https://github.com/legalforce-research/tokenizer-speed-bench/releases/tag/vibrato-0.5.0-benchmark).
 
 ## Machine
 
